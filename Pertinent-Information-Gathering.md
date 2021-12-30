@@ -1,3 +1,5 @@
+##  TEAM INFORMATION
+
 |Sl.No|Student Name|SRN.No|Roll.No|Contact.No|Email-id
 |-----|------------|------|-------|----------|--------|
 | 1.  |Swati halasinakatti|01FE21BBT002|152|9164107501|01FE21BBT002@kletech.ac.in|
@@ -6,15 +8,15 @@
 | 4.  |Sayed Shadab Kittur|01FE21BCV002|102|7338693964|01FE21BCV002@kletech.ac.in|
 
 
-|Introduction:
-|Rangoli Is An Essential part of Indian culture. We can see rangoli in every other house. But sometimes few desings are too complicated or some people are not good at the traditional art and rangoli and fail to do rangoli. A rangoli bot will help to create unique desings and patterns which will make it easier for everyone to do rangoli.
+##  Introduction:
+Rangoli is an essential part of Indian culture. We can see Rangoli in every other household. The Rangoli can also be considered as an important craftsmanship. But sometimes few designs are too complicated or some people are not good at the traditional visual art of Rangoli and fail to do it. A Rangoli bot will help to create unique designs and patterns which will make it easier for everyone to do Rangoli. We are creating a bot which will mimic the human way of perception from viewing and drawing based on human modelling of Rangoli. Here we will control the behavior of Rangoli bot as  of to match human behavior. Rangoli bots can save time of humans and help them tedious and time consuming work. This project emphasis on outdoor painting and creation of another domestic usable robot.
+
+# Pertinent Information Gathering:
+## Need Statement:
+Team 5 Of Division A has chosen rangoli bot as the prototype to work on for engineering exploration project.
 
 
-|Need Statement:
-|Team 5 Of Division A has chosen rangoli bot as the prototype to work on for engineering exploration project.
-
-
-|Gathered Information:
+## Gathered Information:
 |SL.NO|Rangoli BOT|Electrical Components|
 |-----|-----------|---------------------|
 | 1.  |Arduino UNO|The arduino UNO is an open source microcontroller board on the ATmega328.It has 20 digital input and output pins a 16MHz resonator.a USB connection a power jack an in circuit system programming header and a reset button.
@@ -28,8 +30,15 @@
 
 
 
+## More information:
+
+In this project, we are working on a robot which will help to draw a visual art "Rangoli" while also maintaining the proper scaling and projection angle of the surface art which will resemble as of a human work. For that, we need to take multilayered approach to attain uneven surface painting using a physical moving agent, an optical feedback and an intermediate system guidelines / guide grid.
 
 
 
+| Source courtesy |
+|-----------------|
+|researchgate.net website on Google by Jit Sengupta and Suman Deb|
+|2020-2021 D division |
 
 
